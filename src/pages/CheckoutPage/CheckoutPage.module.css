@@ -1,0 +1,223 @@
+.checkoutPage {
+	padding: 20px 0;
+}
+
+.checkoutPage h1 {
+	font-size: 36px;
+	color: #2e7d32;
+	margin-bottom: 30px;
+}
+
+.checkoutContent {
+	display: grid;
+	grid-template-columns: 1fr 400px;
+	gap: 40px;
+}
+
+.formSection {
+	background-color: white;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.formSection h2 {
+	margin-bottom: 25px;
+	color: #333;
+}
+
+.checkoutForm {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.formRow {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+}
+
+.formGroup {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.formGroup label {
+	font-weight: 600;
+	color: #555;
+	font-size: 14px;
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+	padding: 12px 15px;
+	border: 2px solid #ddd;
+	border-radius: 6px;
+	font-size: 16px;
+	transition: border-color 0.3s;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus,
+.formGroup select:focus {
+	outline: none;
+	border-color: #4caf50;
+}
+
+.errorInput {
+	border-color: #ff4444 !important;
+}
+
+.errorMessage {
+	color: #ff4444;
+	font-size: 14px;
+	margin-top: 5px;
+}
+
+.paymentSelect {
+	background-color: white;
+	cursor: pointer;
+}
+
+.submitButton {
+	padding: 18px;
+	background-color: #4caf50;
+	color: white;
+	border: none;
+	border-radius: 8px;
+	font-size: 18px;
+	font-weight: bold;
+	cursor: pointer;
+	margin-top: 10px;
+	transition: background-color 0.3s;
+}
+
+.submitButton:hover {
+	background-color: #45a049;
+}
+
+.orderSummary {
+	background-color: white;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+	height: fit-content;
+	position: sticky;
+	top: 20px;
+}
+
+.orderSummary h2 {
+	margin-bottom: 25px;
+	color: #333;
+	font-size: 24px;
+	text-align: center;
+}
+
+.orderItems {
+	margin-bottom: 30px;
+}
+
+.orderItem {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 0;
+	border-bottom: 1px solid #eee;
+}
+
+.orderItem:last-child {
+	border-bottom: none;
+}
+
+.orderItemInfo {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.orderItemName {
+	font-weight: 500;
+	color: #333;
+}
+
+.orderItemQuantity {
+	font-size: 14px;
+	color: #666;
+}
+
+.orderItemPrice {
+	font-weight: bold;
+	color: #2e7d32;
+}
+
+.summaryDetails {
+	margin-top: 20px;
+}
+
+.summaryRow {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 15px;
+	font-size: 16px;
+	color: #666;
+}
+
+.freeDelivery {
+	color: #4caf50;
+	font-weight: bold;
+}
+
+.divider {
+	height: 1px;
+	background-color: #eee;
+	margin: 20px 0;
+}
+
+.totalRow {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.totalAmount {
+	font-size: 28px;
+	color: #2e7d32;
+}
+
+.emptyCartMessage {
+	text-align: center;
+	padding: 60px 20px;
+	background-color: #f9f9f9;
+	border-radius: 10px;
+	margin-top: 40px;
+}
+
+.emptyCartMessage h2 {
+	color: #666;
+	margin-bottom: 15px;
+}
+
+.emptyCartMessage p {
+	color: #999;
+	margin-bottom: 25px;
+}
+
+.emptyCartMessage button {
+	padding: 12px 30px;
+	background-color: #4caf50;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.emptyCartMessage button:hover {
+	background-color: #45a049;
+}

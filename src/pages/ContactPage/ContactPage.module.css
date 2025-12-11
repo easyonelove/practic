@@ -1,0 +1,191 @@
+.contactPage {
+	padding: 0;
+}
+
+.hero {
+	padding: 80px 24px;
+	text-align: center;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: white;
+	margin-bottom: 64px;
+}
+
+.hero h1 {
+	font-size: 48px;
+	margin-bottom: 20px;
+}
+
+.subtitle {
+	font-size: 20px;
+	opacity: 0.9;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.contactContent {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 64px;
+	margin-bottom: 80px;
+}
+
+@media (max-width: 992px) {
+	.contactContent {
+		grid-template-columns: 1fr;
+	}
+}
+
+.contactInfo h2,
+.contactForm h2 {
+	font-size: 32px;
+	margin-bottom: 32px;
+	color: #333;
+}
+
+.contactItem {
+	display: flex;
+	gap: 20px;
+	margin-bottom: 32px;
+	padding: 24px;
+	background: white;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contactIcon {
+	font-size: 24px;
+	color: #4caf50;
+	min-width: 40px;
+}
+
+.contactDetails h3 {
+	font-size: 18px;
+	margin-bottom: 8px;
+	color: #333;
+}
+
+.contactDetails p {
+	color: #666;
+	margin-bottom: 4px;
+	line-height: 1.6;
+}
+
+.contactNote {
+	font-size: 14px;
+	color: #888;
+}
+
+.form {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+.formGroup {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.formGroup label {
+	font-weight: 600;
+	color: #555;
+	font-size: 15px;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+	padding: 14px 16px;
+	border: 2px solid #e0e0e0;
+	border-radius: 8px;
+	font-size: 16px;
+	font-family: inherit;
+	transition: border-color 0.3s;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+	outline: none;
+	border-color: #4caf50;
+}
+
+.errorInput {
+	border-color: #ff4444 !important;
+}
+
+.errorMessage {
+	color: #ff4444;
+	font-size: 14px;
+	margin-top: 4px;
+}
+
+.submitButton {
+	background: #4caf50;
+	color: white;
+	border: none;
+	padding: 16px 32px;
+	border-radius: 8px;
+	font-size: 18px;
+	font-weight: 600;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	transition: background 0.3s, transform 0.3s;
+	margin-top: 16px;
+}
+
+.submitButton:hover {
+	background: #45a049;
+	transform: translateY(-2px);
+}
+
+.mapSection {
+	margin-bottom: 80px;
+}
+
+.mapSection h2 {
+	font-size: 32px;
+	margin-bottom: 32px;
+	color: #333;
+	text-align: center;
+}
+
+.mapContainer {
+	background: white;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+	height: 400px;
+}
+
+.mapPlaceholder {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+	color: #666;
+	text-align: center;
+}
+
+.mapMarker {
+	font-size: 64px;
+	margin-bottom: 20px;
+}
+
+.mapNote {
+	font-size: 14px;
+	color: #888;
+	margin-top: 8px;
+}

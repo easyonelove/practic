@@ -1,0 +1,259 @@
+.blogPage {
+	padding: 0;
+}
+
+.hero {
+	padding: 80px 24px;
+	text-align: center;
+	background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
+	color: white;
+	margin-bottom: 64px;
+}
+
+.hero h1 {
+	font-size: 48px;
+	margin-bottom: 20px;
+}
+
+.subtitle {
+	font-size: 20px;
+	opacity: 0.9;
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.featuredPost {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 48px;
+	margin-bottom: 80px;
+	background: white;
+	border-radius: 16px;
+	overflow: hidden;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+	.featuredPost {
+		grid-template-columns: 1fr;
+	}
+}
+
+.featuredImage {
+	height: 400px;
+	position: relative;
+}
+
+.featuredBadge {
+	position: absolute;
+	top: 24px;
+	left: 24px;
+	background: white;
+	color: #4caf50;
+	padding: 8px 16px;
+	border-radius: 20px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.featuredContent {
+	padding: 48px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.postMeta {
+	display: flex;
+	gap: 20px;
+	margin-bottom: 20px;
+	flex-wrap: wrap;
+}
+
+.metaItem {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: #666;
+	font-size: 14px;
+}
+
+.featuredTitle {
+	font-size: 32px;
+	margin-bottom: 20px;
+	color: #333;
+	line-height: 1.3;
+}
+
+.featuredExcerpt {
+	font-size: 18px;
+	color: #666;
+	margin-bottom: 32px;
+	line-height: 1.6;
+}
+
+.readMore {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: #4caf50;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 18px;
+	transition: gap 0.3s;
+}
+
+.readMore:hover {
+	gap: 12px;
+}
+
+.sectionTitle {
+	font-size: 36px;
+	margin-bottom: 48px;
+	color: #333;
+	text-align: center;
+}
+
+.postsGrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+	gap: 32px;
+	margin-bottom: 80px;
+}
+
+.postCard {
+	background: white;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+	transition: transform 0.3s;
+}
+
+.postCard:hover {
+	transform: translateY(-8px);
+}
+
+.postImage {
+	height: 200px;
+	position: relative;
+}
+
+.postCategory {
+	position: absolute;
+	top: 16px;
+	left: 16px;
+	background: white;
+	color: #333;
+	padding: 6px 12px;
+	border-radius: 20px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.postContent {
+	padding: 24px;
+}
+
+.postTitle {
+	font-size: 20px;
+	margin: 16px 0;
+	color: #333;
+	line-height: 1.4;
+}
+
+.postExcerpt {
+	color: #666;
+	margin-bottom: 20px;
+	line-height: 1.6;
+}
+
+.postFooter {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding-top: 16px;
+	border-top: 1px solid #eee;
+}
+
+.readTime {
+	color: #888;
+	font-size: 14px;
+}
+
+.readLink {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: #4caf50;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.newsletter {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: white;
+	padding: 64px;
+	border-radius: 16px;
+	text-align: center;
+	margin-bottom: 80px;
+}
+
+.newsletterContent {
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.newsletter h2 {
+	font-size: 32px;
+	margin-bottom: 16px;
+}
+
+.newsletter p {
+	font-size: 18px;
+	opacity: 0.9;
+	margin-bottom: 32px;
+}
+
+.newsletterForm {
+	display: flex;
+	gap: 16px;
+	max-width: 500px;
+	margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+	.newsletterForm {
+		flex-direction: column;
+	}
+}
+
+.newsletterInput {
+	flex: 1;
+	padding: 16px 24px;
+	border: none;
+	border-radius: 8px;
+	font-size: 16px;
+}
+
+.newsletterButton {
+	background: #4caf50;
+	color: white;
+	border: none;
+	padding: 16px 32px;
+	border-radius: 8px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.3s;
+}
+
+.newsletterButton:hover {
+	background: #45a049;
+}
